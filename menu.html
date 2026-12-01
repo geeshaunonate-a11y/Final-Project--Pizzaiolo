@@ -1,0 +1,421 @@
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    
+
+    body {
+        background-color: black;
+        color: white;
+    }
+     
+    header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    gap: 60px; 
+    
+}
+
+.product-number {
+    font-family: 'Times New Roman'serif;
+    font-size: 30px;
+    top: 0px;
+    left:0px;
+  
+}
+    .II {
+        color:red;
+    }
+
+    .Pizza {
+        color:white;
+    }
+    
+    .explain {
+        color: black;
+    }
+    
+
+nav {
+    font-size: 25px;
+    font-family: Arial;
+}
+
+nav a {
+    color:white;
+    text-decoration: none;
+    gap:80px;
+    padding:9px;
+    border-radius:60px;
+    transition: background-color 0.2s ease;
+}
+
+nav a:hover {
+    background-color:red;
+    border-radius: 60px;
+}
+    
+    .boxes {
+        display: flex;
+        align-items: flex-start;
+        min-height: calc(100vh - 90px);
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .productss {
+        flex: 1;
+        padding: 20px 30px 60px;
+        
+    }
+
+
+    .productmenu {
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .pizzacard {
+        background-color: white;
+        color: black;
+        border-radius: 14px;
+        overflow: hidden;
+        width:950px;
+        display: flex;
+        align-items: stretch;
+        min-height: 185px;
+        box-shadow: 0 4px 12px rgba(255, 255, 255, 0.08);
+        transition: transform 0.2s ease;
+        cursor: pointer;
+    }
+
+    .pizzacard:hover {
+        transform: translateY(-4px);
+    }
+
+    .pizzaimages-box {
+        width: 145px;
+        flex-shrink: 0;
+        position: relative;
+        overflow: hidden;
+        background-color: lightgray;
+    }
+
+    .pizzaimages-box img {
+        width: 190px;
+        height: 190px;
+        object-fit: cover;
+        position: absolute;
+        top: 50%;
+        left: -45px;
+        transform: translateY(-50%);
+    }
+
+    .cardinformations {
+        flex: 1;
+        padding: 18px 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .cardinformations h3 {
+        font-size: 19px;
+        font-weight: bold;
+        color: black;
+        margin-bottom: 6px;
+    }
+
+    .description {
+        font-size: 13px;
+        color: gray;
+        line-height: 1.4;
+        margin-bottom: 12px;
+    }
+
+    .placeprice {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+    }
+
+    .priceee {
+        display: block;
+        font-size: 11px;
+        color: #777777;
+    }
+
+    .main-price {
+        font-size: 20px;
+        font-weight: bold;
+        color: #111111;
+    }
+
+    .orderbuttons {
+        background-color: red;
+        color: white;
+        border: none;
+        padding: 8px 24px;
+        border-radius: 30px;
+        font-size: 13px;
+        font-weight: bold;
+        letter-spacing: 0.5px;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+    }
+
+    .orderbuttons:hover {
+        background-color: darkred;
+    }
+
+    
+    .formside {
+        width: 380px;
+        height:440px;
+        margin-top:45px;
+        position: fixed;
+        top: 110px;
+        right: 25px;
+        background-color: white;
+        color: black;
+        border-radius: 14px;
+        display: flex;
+        flex-direction: column;
+        padding: 24px;
+        overflow-y: auto;
+        z-index: 50;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        gap: 16px;
+    }
+
+    .cartorder-title {
+        font-size: 22px;
+        font-weight: bold;
+        color: black;
+    }
+
+    .placeorder {
+        font-size: 16px;
+        font-weight: bold;
+        color: black;
+        padding-bottom: 8px;
+        border-bottom: 1px solid #eeeeee;
+    }
+
+    .orderlistss {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        max-height: 150px;
+        overflow-y: auto;
+        padding-right: 4px;
+    }
+
+    .itemproducts {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 8px;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+    .itemproducts-info h4 {
+        font-size: 13px;
+        margin-bottom: 2px;
+    }
+
+    .itemproducts-info p {
+        font-size: 12px;
+        color: #666666;
+    }
+
+
+
+    .btn-submit-order {
+        margin-top: 4px;
+        width: 100%;
+        background-color: red;
+        color: white;
+        padding: 12px;
+        font-weight: bold;
+        font-size: 14px;
+        border-radius:20px;
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.4s ease, transform 0.3s ease;
+    }
+
+    .btn-submit-order:hover {
+        transform: scale(1.0);
+        background-color: darkred;
+    }
+
+.fulllayout {
+    display:flex;
+}
+   
+
+    @media (max-width: 900px) {
+        .boxes { flex-direction: column; }
+        .productss { max-width: 100%; }
+        .formside {
+            position: static;
+            width: 100%;
+            height: auto;
+            margin-top: 20px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="product-number">
+        <h1><span class="II">II</span>
+        <span class="Pizza">Pizzaiolo</span></h1>
+    </div>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="boxes" id="boxes">
+   
+    <div class="productss">
+
+<div class="fulllayout">
+        <div class="productmenu">
+            <div class="pizzacard">
+                <div class="pizzaimages-box">
+                    <img src="https://img.freepik.com/premium-photo/margherita-pizza-isolated-white-background_1028714-254.jpg" alt="Special Margherita">
+                </div>
+                <div class="cardinformations">
+                    <div>
+                        <h3>Special Margherita</h3>
+                        <p class="description">Tomato sauce, Mozzarella cheese, and Basil leaves.</p>
+                    </div>
+                    <div class="placeprice">
+                        <div>
+                            <span class="priceee">Price:</span>
+                            <span class="main-price">₱400.00</span>
+                        </div>
+                        <button class="orderbuttons" id="btn1">ORDER</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pizzacard">
+                <div class="pizzaimages-box">
+                    <img src="https://img.freepik.com/premium-photo/pepperoni-pizza-with-white-background_862330-1705.jpg" alt="Pepperoni">
+                </div>
+                <div class="cardinformations">
+                    <div>
+                        <h3>Pepperoni</h3>
+                        <p class="description">Pepperoni slices, Mozzarella cheese, and Tomato sauce.</p>
+                    </div>
+                    <div class="placeprice">
+                        <div>
+                            <span class="priceee">Price:</span>
+                            <span class="main-price">₱200.00</span>
+                        </div>
+                        <button class="orderbuttons" id="btn2">ORDER</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pizzacard">
+                <div class="pizzaimages-box">
+                    <img src="https://img.freepik.com/premium-photo/buffalo-chicken-pizza-isolated-white-background_787273-9236.jpg" alt="BBQ Chicken">
+                </div>
+                <div class="cardinformations">
+                    <div>
+                        <h3>BBQ Chicken</h3>
+                        <p class="description">Chicken, Barbecue sauce, Onions, and Cheddar-mozzarella cheese.</p>
+                    </div>
+                    <div class="placeprice">
+                        <div>
+                            <span class="priceee">Price:</span>
+                            <span class="main-price">₱400.00</span>
+                        </div>
+                        <button class="orderbuttons" id="btn3">ORDER</button>
+                    </div>
+                </div>
+            </div>
+     
+            <div class="pizzacard">
+                <div class="pizzaimages-box">
+                    <img src="https://thumbs.dreamstime.com/b/top-view-mushroom-pizza-top-view-mushroom-pizza-white-background-297044989.jpg" alt="Beef and Mushroom">
+                </div>
+                <div class="cardinformations">
+                    <div>
+                        <h3>Beef and Mushroom</h3>
+                        <p class="description">Ground beef, Mushrooms, and Mozzarella cheese.</p>
+                    </div>
+                    <div class="placeprice">
+                        <div>
+                            <span class="priceee">Price:</span>
+                            <span class="main-price">₱300.00</span>
+                        </div>
+                        <button class="orderbuttons" id="btn4">ORDER</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+var total = 0;
+
+document.getElementById("boxes").innerHTML += "<div class='formside'>" +
+    "<div class='cartorder-title'>Your Order</div>" +
+    "<div class='placeorder'>Order Summary</div>" +
+    "<div class='orderlistss' id='orderlist'></div>" +
+    "<div id='totalprice'>Total: ₱0.00</div>" +
+    "<button class='btn-submit-order' id='ordernow'>PLACE ORDER</button>" +
+    "</div>";
+
+document.getElementById("btn1").onclick = function() {
+    total = total + 400;
+    document.getElementById("orderlist").innerHTML += "<div class='itemproducts'><div class='itemproducts-info'><h4>Special Margherita</h4><p>₱400.00</p></div></div>";
+    document.getElementById("totalprice").innerText = "Total: ₱" + total + ".00";
+};
+
+document.getElementById("btn2").onclick = function() {
+    total = total + 200;
+    document.getElementById("orderlist").innerHTML += "<div class='itemproducts'><div class='itemproducts-info'><h4>Pepperoni</h4><p>₱200.00</p></div></div>";
+    document.getElementById("totalprice").innerText = "Total: ₱" + total + ".00";
+};
+
+document.getElementById("btn3").onclick = function() {
+    total = total + 400;
+    document.getElementById("orderlist").innerHTML += "<div class='itemproducts'><div class='itemproducts-info'><h4>BBQ Chicken</h4><p>₱400.00</p></div></div>";
+    document.getElementById("totalprice").innerText = "Total: ₱" + total + ".00";
+};
+
+document.getElementById("btn4").onclick = function() {
+    total = total + 300;
+    document.getElementById("orderlist").innerHTML += "<div class='itemproducts'><div class='itemproducts-info'><h4>Beef and Mushroom</h4><p>₱300.00</p></div></div>";
+    document.getElementById("totalprice").innerText = "Total: ₱" + total + ".00";
+};
+
+document.getElementById("ordernow").onclick = function() {
+    if (total == 0) {
+        alert("You have no orders yet!");
+    } else {
+        alert("Thank you for your order! Your total is ₱" + total + ".00");
+        total = 0;
+        document.getElementById("orderlist").innerHTML = "";
+        document.getElementById("totalprice").innerText = "Total: ₱0.00";
+    }
+};
+</script>
+</div>
+</body>
+</html>

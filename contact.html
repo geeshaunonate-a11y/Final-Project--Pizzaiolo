@@ -1,0 +1,179 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    gap: 60px; 
+    
+}
+
+.product-number {
+    font-family: Times New Roman;
+    font-size: 30px;
+    top: 0px;
+    left:0px;
+  
+}
+    .II {
+        color:red;
+    }
+
+    .Pizza {
+        color:white;
+    }
+    
+
+nav {
+    font-size: 25px;
+}
+
+nav a {
+    color:white;
+    text-decoration: none;
+    gap:80px;
+    padding:9px;
+    border-radius:60px;
+    transition: background-color 0.2s ease;
+}
+
+nav a:hover {
+    background-color:red;
+    border-radius: 60px;
+}
+
+body {
+ background-color:black;    
+ font-family: Arial;
+}
+    .contactus {
+        font-size:20px;
+      font-family: Arial;
+      color:white;
+      text-align:center;
+    }
+    
+    .fulllayout {
+        display:flex;
+        justify-content: center;
+        align-items: stretch;
+        gap: 30px;
+        margin: 30px auto;
+    }
+    
+    .infos {
+        background-color:white;
+        color:black;
+        padding: 20px;
+        width: 500px;
+        border-radius: 10px;
+    }
+ 
+ .form {
+     background-color:white;
+     color:black;
+     margin:20px;
+     padding:20px;
+     width:420px;
+     border-radius:10px;
+ }
+ 
+ .contact-form {
+    background-color: white;
+    padding: 10px;
+    border:1px solid lightgray;
+    outline:none;
+    border-radius: 10px;
+    width:300px;
+}
+
+ .contact-form:focus {
+    background-color: white;
+    padding: 10px;
+    border:1px solid black;
+}
+
+.button {
+     color: #ffffff;
+            text-decoration: none;
+            padding: 12px 32px;
+            font-size: 18px;
+            border-radius: 10px;
+            background-color: red;
+            transition: background-color 0.4s ease, transform 0.3s ease;
+            border:none;
+            display: inline-block;
+}
+
+.button:hover {
+            transform: scale(1.05);
+            background-color: darkred;
+            color: white; 
+        }
+</style>
+
+<header>
+    <div class="product-number">
+        <h1><span class="II">II</span>
+        <span class="Pizza">Pizzaiolo</span></h1>
+    </div>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        
+    </nav>
+    
+    </header>
+<div class="contactus">
+<h1>Contact Us!</h1>
+</div>
+
+<div class="fulllayout">
+    
+    <div class="infos">
+        <h2 style="font-size:30px;color:red">Informations</h2>
+        <h3>Phone Number</h3>
+        <p>63+ 912 345 6789</p>
+        
+        <h3>Telephone Number</h3>
+        <p>(02) 1234-5678</p>
+        
+        <h3>Email Address</h3>
+        <p>iipizzaiolo@</p>
+        
+        <h3>Location</h3>
+        <p>123 Street, December Ave., San Pedro, 4023, Laguna, Philippines</p>
+        
+        <h3>Follow Us</h3>
+        <p>Facebook: OfficialIIPizzaiolo</p>
+        <p>Instagram: ii.pizzaiolo</p>
+        <p>Tiktok: iipizzaiolo</p>
+    </div>
+
+
+ <div class="form">
+                <h2 style="font-size:30px;color:red">Contact Us</h2>
+
+                <form>
+                    <label for="name">Enter your Name</label><br>
+                    <input type="text" id="name" class="contact-form" placeholder="Last Name, First Name, Middle Name" required> <br><br>
+
+                    <label for="email">Enter your  Email</label><br>
+                    <input type="email" id="email" class="contact-form" placeholder="JuanDelaCruz@email.com" required> <br><br>
+
+                    <label for="subject">Enter your Phone Number</label><br>
+                    <input type="text" id="subject" class="contact-form" placeholder="09XX-XXX-XXXX"> <br><br>
+
+                    <label for="message">Message</label><br>
+                    <textarea id="message" class="contact-form" placeholder="Write your message..." required></textarea> <br><br>
+
+                    <button class="button" type="submit">Send Message</button>
+                </form>
+</div>
+</div>
